@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeTune - Lecteur Musical Deezer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="app-header">
+        <h1>VibeTune 🎧</h1>
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Rechercher artiste ou titre...">
+            <button id="search-button">Rechercher</button>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="results-section">
+            <h2>Résultats de la Recherche</h2>
+            <div id="results-grid" class="grid-container">
+                <p class="initial-message">Commencez par chercher votre musique préférée !</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="player-bar">
+        <p id="current-track-info">Aucun titre en lecture.</p>
+        <audio id="audio-player" controls></audio>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
